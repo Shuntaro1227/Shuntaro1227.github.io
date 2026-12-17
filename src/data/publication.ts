@@ -14,8 +14,8 @@ export interface Publication {
 
 export const publicationData: Publication[] = [
   {
-    year: "2026",
-    conference: "preprint",
+    year: "2027",
+    conference: "ICLR",
     title: "CANDLE: Cortical Null-Space Decomposition for Noninvasive Brain Source Imaging",
     authors: "Shuntaro Suzuki, Yuiga Wada, Komei Sugiura",
     paperUrl: "https://arxiv.org/abs/2610.07824",

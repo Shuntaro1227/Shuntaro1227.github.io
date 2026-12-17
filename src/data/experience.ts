@@ -18,7 +18,7 @@ export const experienceData: Experience[] = [
     logoUrl: "/images/suntory_icon.png",
   },
   {
-    date: "Jun. 2025 - Present",
+    date: "Jun. 2025 - May 2026",
     title: "Research Intern",
     company: "Neurogica Inc., Japan",
     companyUrl: "https://www.neurogica.com/",
